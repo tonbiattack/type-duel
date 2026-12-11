@@ -352,6 +352,16 @@ export function App(): React.JSX.Element {
   const footer = (
     <footer className="app-footer">
       <span>Type Duel — TypeScript 型判定パズル</span>
+      <span aria-hidden="true"> · </span>
+      <a
+        className="app-footer-link"
+        href="https://tonbiattack.github.io/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="他のアプリを見る（新しいタブで開きます）"
+      >
+        他のアプリを見る<span aria-hidden="true"> ↗</span>
+      </a>
     </footer>
   );
 
