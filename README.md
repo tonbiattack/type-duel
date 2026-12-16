@@ -156,6 +156,8 @@ npm run dev
 | `npm run format:check` | 整形されているか確認 |
 | `npm run test` | Vitest（1 回実行） |
 | `npm run test:watch` | Vitest（ウォッチ） |
+| `npm run sync:counts` | 問題データの件数を README と `index.html` に反映 |
+| `npm run check:counts` | 問題数の表記が最新か確認（更新が必要なら失敗） |
 | `npm run verify` | typecheck → lint → test → build をまとめて実行 |
 
 ### 実ブラウザでの疎通確認（任意）
@@ -222,7 +224,9 @@ detectiveQuestion({
 ```
 
 追加したら `npm run test` を実行してください。`tests/questions.test.ts` が
-TypeScript Compiler API で全問を検証します。
+TypeScript Compiler API で全問を検証します。問題を追加・削除したら
+`npm run sync:counts` を実行して、README と `index.html` の問題数表記を更新してください
+（更新漏れは `tests/question-counts.test.ts` が検出します）。
 
 ### 段階解説を付ける（任意）
 
